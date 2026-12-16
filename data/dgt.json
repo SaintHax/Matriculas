@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "source": "https://www.dgt.es/menusecundario/dgt-en-cifras/matraba-listados/matriculaciones-automoviles-diario.html",
   "daily": {
     "2026-10-01": "NTB",
@@ -53,7 +53,8 @@
     "2026-12-09": "NVV",
     "2026-12-10": "NVW",
     "2026-12-11": "NVW",
-    "2026-12-13": "NVW"
+    "2026-12-13": "NVW",
+    "2026-12-14": "NVX"
   },
   "monthEnds": {
     "2026-08": {
@@ -74,11 +75,11 @@
     "2026-11": {
       "date": "2026-11-30",
       "letters": "NVR",
-      "source": "DGT-diario"
+      "source": "DGT-mensual"
     },
     "2026-12": {
-      "date": "2026-12-13",
-      "letters": "NVW",
+      "date": "2026-12-14",
+      "letters": "NVX",
       "source": "DGT-diario"
     }
   }
