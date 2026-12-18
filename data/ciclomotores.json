@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "note": "Hitos de fecha documentados, no tabla mensual completa. No interpolar intervalos amplios como mes exacto.",
   "references": [
     {
@@ -221,6 +221,12 @@
     {
       "plate": "C2025BWZ",
       "date": "2026-12-15",
+      "precision": "observed",
+      "source": "https://www.seisenlinea.com/ultima-matricula/"
+    },
+    {
+      "plate": "C2218BWZ",
+      "date": "2026-12-17",
       "precision": "observed",
       "source": "https://www.seisenlinea.com/ultima-matricula/"
     }
